@@ -12,8 +12,8 @@ The newest way to install a webpage as an app!
 8. Replace the "MyApp." in "description" with the description of your app.
 9. Go to <a href="https://favicon.io/favicon-converter#generate-from-image">Favicon.io</a> and upload your logo image.
 10. Press "Download favicon package" and extract the zip file.
-11. Then, upload all files in the folder that was extracted to the GitHub repository.
-12. Then, deploy it to Cloudflare (or something else).
+11. Then, upload `android-chrome-192x192.png` and `android-chrome-512x512.png` to the GitHub repository.
+12. Then, deploy it to Cloudflare (or another provider).
 13. You're finished!!
 
 ## How to test
