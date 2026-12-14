@@ -1,12 +1,12 @@
 # Installable JavaScript App
-The newest way to install a webpage as a app!
+The newest way to install a webpage as an app!
 
 ## How to install
 1. Click "Use this template" and "Create a new repository".
 2. Follow the instructions.
 3. Open the <a href="index.html">index.html</a> file and click the pen button.
-4. Replace the <title>My Game</title> in the file to <title>**Your App Name**</title> (replace the "your app name" with your app name)
-5. Replace the "https://website/website" in <iframe src="https://website/website"></iframe> with your website.
+4. Replace the `<title>My Game</title>` in the file to `<title>Your App Name</title>` (replace the "your app name" with your app name)
+5. Replace the "https://website/website" in `<iframe src="https://website/website"></iframe>` with your website.
 6. Open <a href="manifest.json">manifest.json</a> (and click the pen button)
 7. Replace the "MyApp" in "name" and "short_name" with your app name. There can be spaces.
 8. Replace the "MyApp." in "description" with the description.
