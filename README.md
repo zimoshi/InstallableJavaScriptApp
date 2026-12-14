@@ -2,7 +2,7 @@
 The newest way to install a webpage as a app!
 
 ## How to install
-1. Click "Fork".
+1. Click "Use this template" and "Create a new repository".
 2. Follow the instructions.
 3. Open the <a href="index.html">index.html</a> file and click the pen button.
 4. Replace the <title>My Game</title> in the file to <title>**Your App Name**</title> (replace the "your app name" with your app name)
